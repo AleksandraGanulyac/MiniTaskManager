@@ -39,6 +39,10 @@ public class Task {
     }
 
     public void setAssigner(User user){
+        if(assigner != null){
+            System.out.println("Исполнитель уже назначен");
+            return;
+        }
         assigner = user;
     }
 

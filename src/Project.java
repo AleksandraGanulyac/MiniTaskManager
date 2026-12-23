@@ -3,10 +3,20 @@ import java.util.Iterator;
 import java.util.List;
 
 public class Project {
-    private int id;
+    TaskManager taskManager;
     private String name;
     private String description;
     private List <Task> tasks = new ArrayList<>();
+
+    Project(String name, String description, TaskManager taskManager){
+        this.name = name;
+        this.description = description;
+        this.taskManager = taskManager;
+    }
+
+    public String projectDisplayInfo(){
+        return " Name: " + name + " Description: " + description;
+    }
 
     private int nextTaskId = 1;
 
@@ -50,5 +60,9 @@ public class Project {
                 task.displayInfo();
             }
         }
+    }
+
+    public List<Task> getTasks(){
+        return tasks;
     }
 }

@@ -22,4 +22,8 @@ public class User {
     public String getEmail() {
         return email;
     }
+
+    public String displayInfo(){
+        return "ID: " + id + " Name: " + name + " Email: " + email;
+    }
 }
